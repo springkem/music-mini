@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Dark theme palette — Music Pro */
+    --background: 240 30% 6%;          /* #0f0f23 */
+    --background-soft: 240 30% 11%;    /* #1a1a2e */
+    --foreground: 210 40% 96%;         /* #e2e8f0 */
+    --foreground-muted: 215 20% 65%;   /* #94a3b8 */
+
+    --card: 240 28% 10%;
+    --card-foreground: 210 40% 96%;
+    --card-hover: 240 28% 14%;
+
+    --popover: 240 30% 10%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 263 70% 60%;            /* #7c3aed (violet) */
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 263 70% 65%;
+
+    --secondary: 240 24% 16%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 240 24% 16%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 240 24% 16%;
+    --accent-foreground: 210 40% 96%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 22% 18%;
+    --input: 240 22% 18%;
+    --ring: 263 70% 60%;
+
+    --brand-pink: 322 81% 60%;          /* #ec4899 */
+    --brand-orange: 38 95% 53%;         /* #f59e0b */
+
+    --radius: 0.5rem;
+  }
+
+  /* Light theme */
+  html.light {
+    --background: 0 0% 100%;
+    --background-soft: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --foreground-muted: 215 16% 47%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --card-hover: 210 40% 96%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 263 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 263 70% 60%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 263 70% 55%;
+  }
+
+  /* Dark mode（显式标注） */
+  html.dark, :root {
+    /* 已在 :root 中定义 */
+  }
+
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+      Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: hsl(var(--background)); }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted));
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: hsl(var(--accent)); }
+}
+
+@layer components {
+  .gradient-brand {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--brand-pink)) 100%);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--brand-pink)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .glass {
+    background: hsl(var(--card) / 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--border) / 0.6);
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+}

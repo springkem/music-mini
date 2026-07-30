@@ -1,0 +1,35 @@
+{
+  "name": "@songloft/jsc",
+  "version": "2.9.2",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.mts",
+      "import": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.mts"
+  ],
+  "optionalDependencies": {
+    "@songloft/jsc-linux-x64": "workspace:*",
+    "@songloft/jsc-linux-arm64": "workspace:*",
+    "@songloft/jsc-darwin-x64": "workspace:*",
+    "@songloft/jsc-darwin-arm64": "workspace:*",
+    "@songloft/jsc-win32-x64": "workspace:*",
+    "@songloft/jsc-win32-arm64": "workspace:*"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/songloft-org/plugin-toolchain.git",
+    "directory": "packages/jsc"
+  },
+  "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  }
+}

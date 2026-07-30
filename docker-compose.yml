@@ -1,0 +1,42 @@
+# ============================================================================
+#  music-mini — Docker Compose
+#  单容器部署：Go binary 内嵌前端 dist，无需 Nginx
+# ============================================================================
+# 快速启动:
+#   1. cp .env.example .env  并修改 ADMIN_PASSWORD
+#   2. mkdir -p data/music data/plugins
+#   3. docker compose up -d --build
+#   4. 访问 http://localhost:58099  (默认账号 admin / 你设置的密码)
+# ============================================================================
+
+services:
+  music-mini:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: music-mini:latest
+    container_name: music-mini
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      # 音乐文件（只读挂载，避免误写）
+      - "${MUSIC_ROOT:-./data/music}:/app/music:ro"
+      # 数据目录: 数据库 / 日志 / 缓存
+      - ./data:/app/data
+      # JS 插件目录
+      - "${PLUGIN_DIR:-./data/plugins}:/app/plugins"
+    environment:
+      - LISTEN_PORT=${LISTEN_PORT:-58099}
+      - DB_PATH=/app/data/music-mini.db
+      - ADMIN_USERNAME=${ADMIN_USERNAME:-admin}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:?ADMIN_PASSWORD is required}
+      - TZ=${TZ:-Asia/Shanghai}
+      - XIAOMUSIC_ONLINE_URL=${XIAOMUSIC_ONLINE_URL:-}
+      - XIAOMUSIC_ONLINE_DISABLED_PLATFORMS=${XIAOMUSIC_ONLINE_DISABLED_PLATFORMS:-}
+      - MAX_CONCURRENT_DOWNLOADS=${MAX_CONCURRENT_DOWNLOADS:-2}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:${LISTEN_PORT:-58099}/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
+  "name": "电台导入",
+  "version": "2026.6.30",
+  "description": "从 M3U/M3U8 播放列表文件导入电台到 Songloft",
+  "author": "Songloft Team",
+  "homepage": "https://github.com/songloft-org/songloft-plugin-radio",
+  "license": "Apache-2.0",
+  "icon": "icon.svg",
+  "entryPath": "radio",
+  "main": "main.js",
+  "minHostVersion": "2.6.0",
+  "permissions": [
+    "storage",
+    "playlists.read"
+  ],
+  "updateUrl": "https://github.com/songloft-org/songloft-plugin-radio/raw/main/plugin.json",
+  "download_url": "https://github.com/songloft-org/songloft-plugin-radio/releases/download/v2026.6.30/radio.jsplugin.zip",
+  "entryHash": "85a7683495a885b5c7cef27d95e02499175bc0f138489cbba53bdb7ad5007263",
+  "zipHash": "1363d6e1af29aaef0a643579722c73601119082b477ea68e1114c6e56d7bfcd6",
+  "publicPaths": [
+    "/hot",
+    "/lyric",
+    "/lyric-search",
+    "/recommend",
+    "/recommend/toplists",
+    "/search/aggregate",
+    "/search/hot",
+    "/sheet",
+    "/sheet-tags",
+    "/sheets",
+    "/sheets-by-tag",
+    "/toplist",
+    "/toplists"
+  ]
+}

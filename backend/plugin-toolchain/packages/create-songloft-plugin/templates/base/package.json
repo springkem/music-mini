@@ -1,0 +1,17 @@
+{
+  "name": "{{entryPath}}",
+  "version": "0.1.0",
+  "description": "{{description}}",
+  "private": true,
+  "scripts": {
+    "build": "songloft-plugin build",
+    "dev": "songloft-plugin dev",
+    "validate": "songloft-plugin validate",
+    "publish:release": "songloft-plugin publish"
+  },
+  "devDependencies": {
+    "@songloft/plugin-sdk": "workspace:^",
+    "@songloft/plugin-builder": "workspace:^",
+    "typescript": "^5.7.0"
+  }
+}

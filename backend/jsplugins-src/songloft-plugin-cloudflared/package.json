@@ -1,0 +1,17 @@
+{
+  "name": "cloudflared",
+  "version": "2026.6.9",
+  "description": "通过 Cloudflare Tunnel 将本地 Songloft 服务暴露到公网",
+  "private": true,
+  "scripts": {
+    "build": "songloft-plugin build",
+    "dev": "songloft-plugin dev",
+    "validate": "songloft-plugin validate",
+    "publish:release": "songloft-plugin publish"
+  },
+  "devDependencies": {
+    "@songloft/plugin-builder": "^2.4.3",
+    "@songloft/plugin-sdk": "^2.4.3",
+    "typescript": "^5.7.0"
+  }
+}

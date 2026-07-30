@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
+  "name": "Cloudflared 隧道",
+  "version": "2026.6.9",
+  "description": "通过 Cloudflare Tunnel 将本地 Songloft 服务暴露到公网",
+  "author": "Songloft Team",
+  "homepage": "",
+  "license": "Apache-2.0",
+  "entryPath": "cloudflared",
+  "main": "main.js",
+  "minHostVersion": "1.3.0",
+  "permissions": [
+    "storage",
+    "command",
+    "fs"
+  ],
+  "updateUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-cloudflared/main/plugin.json",
+  "download_url": "https://github.com/songloft-org/songloft-plugin-cloudflared/releases/download/v2026.6.9/cloudflared.jsplugin.zip",
+  "entryHash": "",
+  "zipHash": "",
+  "publicPaths": [
+    "/hot",
+    "/lyric",
+    "/lyric-search",
+    "/recommend",
+    "/recommend/toplists",
+    "/search/aggregate",
+    "/search/hot",
+    "/sheet",
+    "/sheet-tags",
+    "/sheets",
+    "/sheets-by-tag",
+    "/toplist",
+    "/toplists"
+  ]
+}

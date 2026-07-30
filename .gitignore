@@ -1,0 +1,26 @@
+# 数据 & 运行时
+data/
+node_modules/
+dist/
+
+# 环境
+.env
+.env.local
+.env.*.local
+
+# 编辑器 & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 日志
+*.log
+logs/
+
+# 临时
+tmp/
+*.tmp
+
+# Docker
+docker-compose.override.yml

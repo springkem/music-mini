@@ -1,0 +1,55 @@
+# Git
+.git
+.gitignore
+.gitmodules
+.gitattributes
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# 文档和临时文件
+*.md
+*.tar.gz
+PROPOSAL.md
+README.md
+CHANGELOG.md
+LICENSE
+
+# 前端 node_modules（构建时重新安装）
+frontend/node_modules
+# 前端构建产物（在镜像内重新构建）
+# frontend/dist (included for pre-built)
+
+# 日志
+logs
+*.log
+
+# 数据目录
+data
+
+# 老架构残留
+backend/Dockerfile
+frontend/Dockerfile
+
+# Backend plugin node_modules (build in container)
+backend/jsplugins-src/*/node_modules
+
+# Backend Go module cache (可重新下载，省几百MB)
+backend/.gomodcache
+backend/.cache
+
+# Backend build artifacts
+backend/songloft
+backend/songloft-player-build
+
+# Backend local data and docs
+backend/docs/swagger
+backend/data
+
+# 根目录 data (songloft.db, plugins 等)
+data
+
+# Backend plugin toolchain node_modules (大小优化，container 内部 install; package.json + src 留下)
+backend/plugin-toolchain/**/node_modules

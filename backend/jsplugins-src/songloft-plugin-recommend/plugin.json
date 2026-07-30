@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
+  "name": "智能推荐",
+  "version": "0.3.0",
+  "description": "每日推荐（4 层搜刮策略）+ 猜你喜欢（3 级冷启动 + 协同过滤）+ 完整反馈闭环（markNegative/collect/metrics）+ AB test。P0-P7 完整，纯插件实现，0 后端改动。",
+  "author": "music-mini team",
+  "homepage": "",
+  "license": "Apache-2.0",
+  "entryPath": "recommend",
+  "main": "main.js",
+  "minHostVersion": "2.6.0",
+  "permissions": [
+    "storage"
+  ],
+  "updateUrl": "",
+  "download_url": "",
+  "entryHash": "",
+  "zipHash": "",
+  "publicPaths": [
+    "/hot",
+    "/lyric",
+    "/lyric-search",
+    "/recommend",
+    "/recommend/toplists",
+    "/search/aggregate",
+    "/search/hot",
+    "/sheet",
+    "/sheet-tags",
+    "/sheets",
+    "/sheets-by-tag",
+    "/toplist",
+    "/toplists"
+  ]
+}

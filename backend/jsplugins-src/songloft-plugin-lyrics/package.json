@@ -1,0 +1,14 @@
+{
+  "name": "songloft-plugin-lyrics",
+  "version": "2026.6.17",
+  "private": true,
+  "scripts": {
+    "build": "songloft-plugin build",
+    "dev": "songloft-plugin dev"
+  },
+  "devDependencies": {
+    "@songloft/plugin-builder": "^2.6.0",
+    "@songloft/plugin-sdk": "^2.6.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
+  "name": "Hostc 隧道",
+  "version": "2026.7.2",
+  "description": "通过 hostc 将本地 Songloft 服务暴露到公网（无需安装额外二进制）",
+  "author": "Songloft Team",
+  "homepage": "",
+  "license": "Apache-2.0",
+  "entryPath": "hostc",
+  "main": "main.js",
+  "minHostVersion": "2.5.0",
+  "permissions": [
+    "storage",
+    "websocket"
+  ],
+  "updateUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-hostc/main/plugin.json",
+  "download_url": "https://github.com/songloft-org/songloft-plugin-hostc/releases/download/v2026.7.2/hostc.jsplugin.zip",
+  "entryHash": "413a0d05f15f694371415d3228aad67a6b292f0bbbc8232694c478cf3b48e92c",
+  "zipHash": "f57b11c335dd0d752766f99359f2ce4e5f95e5078f867df97ccd161cd8c78134",
+  "publicPaths": [
+    "/hot",
+    "/lyric",
+    "/lyric-search",
+    "/recommend",
+    "/recommend/toplists",
+    "/search/aggregate",
+    "/search/hot",
+    "/sheet",
+    "/sheet-tags",
+    "/sheets",
+    "/sheets-by-tag",
+    "/toplist",
+    "/toplists"
+  ]
+}

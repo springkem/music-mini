@@ -1,0 +1,19 @@
+{
+  "name": "@songloft/jsc-linux-arm64",
+  "version": "2.9.2",
+  "description": "QuickJS bytecode compiler for linux arm64",
+  "main": "index.js",
+  "files": [
+    "bin/jsc",
+    "index.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/songloft-org/plugin-toolchain.git",
+    "directory": "packages/jsc-linux-arm64"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
